@@ -1,6 +1,6 @@
 # RFD-Bench: Robot Failure Diagnosis
 
-[![tests](https://github.com/Punyajain-cmd/rfd-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/Punyajain-cmd/rfd-bench/actions/workflows/tests.yml)
+[![tests](https://github.com/Punyajain-cmd/robot-failure-diagnosis-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/Punyajain-cmd/robot-failure-diagnosis-bench/actions/workflows/tests.yml)
 
 RFD-Bench asks a model to read the record of a failed robot episode and say **why** it failed, **when** it first went wrong,
 or that the evidence is **insufficient** to tell. Every episode has one injected cause, and counterfactual twins differ only in that cause.
@@ -31,7 +31,7 @@ or that the evidence is **insufficient** to tell. Every episode has one injected
 ## Quick start (v0)
 
 ```bash
-git clone https://github.com/Punyajain-cmd/rfd-bench && cd rfd-bench
+git clone https://github.com/Punyajain-cmd/robot-failure-diagnosis-bench && cd robot-failure-diagnosis-bench
 pip install -r requirements.txt
 cd v0
 python validate.py     # schema and leakage checks, prints ERRORS 0
