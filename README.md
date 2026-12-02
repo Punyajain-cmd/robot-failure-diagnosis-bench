@@ -116,4 +116,4 @@ expect the dataset files. `sim.py` runs on its own (`pip install mujoco numpy`).
 
 ## License
 
-Code: MIT. v0 data: CC BY 4.0. © 2026 Punya Malaiya Jain.
+Code: MIT, see [`LICENSE`](LICENSE). v0 data: CC BY 4.0, see [`LICENSE-DATA`](LICENSE-DATA). © 2026 Punya Malaiya Jain.
