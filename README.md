@@ -6,6 +6,7 @@ RFD-Bench asks a model to read the record of a failed robot episode and say **wh
 or that the evidence is **insufficient** to tell. Every episode has one injected cause, and counterfactual twins differ only in that cause.
 
 - **Dataset (v0, public):** https://huggingface.co/datasets/punyajain/rfd-bench-v0 (CC BY 4.0, 216 public rows)
+- **v2.1 (public pilot, physics + sim-to-sim gaps):** https://huggingface.co/datasets/punyajain/rfd-bench-v2 (CC BY 4.0, 212 public rows); data, spec, scorer and audit in [`v2/`](v2/README.md)
 - **This repo:** the v0 scorers, validator, shortcut probes and baselines, plus the v1 physics-simulation code (MuJoCo).
 
 > **Status: experimental pilot.** v0 is synthetic text from a scripted kinematic simulator, not real robot logs.
@@ -27,6 +28,7 @@ or that the evidence is **insufficient** to tell. Every episode has one injected
 | `v1/sim.py` | MuJoCo planar-push simulator with physical fault injection |
 | `v1/evalall.py`, `v1/abstain_check.py`, `v1/tune.py` | v1 validation, probes, baselines, abstain check and tuning (reference code) |
 | `v1/report_v1_pilot.txt` | Aggregate v1 pilot report |
+| `v2/` | RFD-Bench v2.1: 212 public rows (jsonl), spec, public scorer and validator, aggregate shortcut audit, private-split manifest. Frames are on Hugging Face. See [v2/README.md](v2/README.md) |
 
 ## Quick start (v0)
 
@@ -102,6 +104,7 @@ expect the dataset files. `sim.py` runs on its own (`pip install mujoco numpy`).
   so the benchmark can still be scored without contamination. Only a sha256 manifest is published.
 - **The episode generators** (`gen.py` for v0 and v1): the generators are deterministic, so publishing them would let
   anyone regenerate the private test rows exactly. They will be released if the private split is retired.
+- **v2.1 private test (F 41, G 18) and the real-engine N family (26 traces)**, with labels, telemetry and frames, plus the v2 generator, for the same reasons. Only a sha256 manifest is published (see [v2/README.md](v2/README.md)).
 - **Per-row model predictions** and `true_hidden_cause` on abstain rows (stripped, as on Hugging Face).
 
 ## Limitations
