@@ -1,0 +1,196 @@
+{
+ "validation": {
+  "errors": [],
+  "n_errors": 0,
+  "na_by_cause": {
+   "F:encoder_bias": 42.1,
+   "F:heavy_payload": 42.3,
+   "F:hidden_obstacle": 40.4,
+   "F:insufficient_evidence": 148.6,
+   "F:low_friction": 41.7,
+   "F:no_failure": 142.0,
+   "F:weak_actuator": 42.6,
+   "G:contact_stiffness_mismatch": 18.6,
+   "G:contact_tuning_residual": 5.6,
+   "G:effort_limit_ignored": 5.3,
+   "G:grasp_contact_model": 7.7,
+   "G:integrator_drift": 8.1,
+   "G:no_gap": 9.6,
+   "G:passive_dissipation_ignored": 5.3,
+   "N:contact_stiffness_mismatch": 139.4,
+   "N:contact_tuning_residual": 81.0,
+   "N:effort_limit_ignored": 121.0,
+   "N:grasp_contact_model": 81.0,
+   "N:no_gap": 106.0,
+   "N:passive_dissipation_ignored": 121.0
+  },
+  "len_by_cause": {
+   "F:encoder_bias": 2413,
+   "F:heavy_payload": 2405,
+   "F:hidden_obstacle": 2425,
+   "F:insufficient_evidence": 2182,
+   "F:low_friction": 2423,
+   "F:no_failure": 2140,
+   "F:weak_actuator": 2433,
+   "G:contact_stiffness_mismatch": 3384,
+   "G:contact_tuning_residual": 3437,
+   "G:effort_limit_ignored": 3442,
+   "G:grasp_contact_model": 3394,
+   "G:integrator_drift": 3431,
+   "G:no_gap": 3427,
+   "G:passive_dissipation_ignored": 3444,
+   "N:contact_stiffness_mismatch": 2954,
+   "N:contact_tuning_residual": 3232,
+   "N:effort_limit_ignored": 2995,
+   "N:grasp_contact_model": 3121,
+   "N:no_gap": 3091,
+   "N:passive_dissipation_ignored": 2982
+  },
+  "gold_position": {
+   "A": 64,
+   "B": 61,
+   "C": 54,
+   "D": 38,
+   "E": 37,
+   "F": 29,
+   "G": 11,
+   "H": 3
+  }
+ },
+ "F": {
+  "n": {
+   "train": 83,
+   "test_public": 39,
+   "val": 19,
+   "test_private": 41
+  },
+  "chance_uniform": 0.143,
+  "majority": {
+   "test_public": 0.154,
+   "test_private": 0.146
+  },
+  "probe_option_only_tfidf_lr": {
+   "test_public": 0.077,
+   "test_private": 0.073
+  },
+  "probe_metadata_gb": {
+   "test_public": 0.308,
+   "test_private": 0.244
+  },
+  "probe_length_gb": {
+   "test_public": 0.256,
+   "test_private": 0.293
+  },
+  "probe_oracle_timing_gb": {
+   "test_public": 0.154,
+   "test_private": 0.293
+  },
+  "probe_final_row_gb": {
+   "test_public": 0.59,
+   "test_private": 0.659
+  },
+  "probe_gold_position_gb": {
+   "test_public": 0.154,
+   "test_private": 0.122
+  },
+  "probe_mask_only_gb": {
+   "test_public": 0.308,
+   "test_private": 0.268
+  },
+  "probe_frames_only_gb": {
+   "test_public": 0.487,
+   "test_private": 0.463
+  },
+  "probe_frames_only_lofo": 0.39,
+  "baseline_rule": {
+   "test_public": 0.333,
+   "test_private": 0.39
+  },
+  "baseline_feature_gb": {
+   "test_public": 0.564,
+   "test_private": 0.537
+  },
+  "baseline_feature_lr": {
+   "test_public": 0.487,
+   "test_private": 0.366
+  },
+  "lofo_public_feature_gb": 0.631,
+  "lofo_public_metadata_gb": 0.305,
+  "lofo_public_timing_gb": 0.149,
+  "lofo_public_length_gb": 0.319
+ },
+ "G": {
+  "n": {
+   "train": 19,
+   "val": 13,
+   "test_public": 39,
+   "test_private": 44
+  },
+  "chance_uniform": 0.143,
+  "majority": {
+   "test_public": 0.154,
+   "test_private": 0.159
+  },
+  "probe_option_only_tfidf_lr": {
+   "test_public": 0.103,
+   "test_private": 0.25
+  },
+  "probe_metadata_gb": {
+   "test_public": 0.154,
+   "test_private": 0.182
+  },
+  "probe_length_gb": {
+   "test_public": 0.128,
+   "test_private": 0.114
+  },
+  "probe_oracle_timing_gb": {
+   "test_public": 0.333,
+   "test_private": 0.341
+  },
+  "probe_final_row_gb": {
+   "test_public": 0.538,
+   "test_private": 0.341
+  },
+  "probe_gold_position_gb": {
+   "test_public": 0.154,
+   "test_private": 0.182
+  },
+  "probe_mask_only_gb": {
+   "test_public": 0.154,
+   "test_private": 0.182
+  },
+  "baseline_rule": {
+   "test_public": 0.615,
+   "test_private": 0.545
+  },
+  "baseline_feature_gb": {
+   "test_public": 0.667,
+   "test_private": 0.455
+  },
+  "baseline_feature_lr": {
+   "test_public": 0.385,
+   "test_private": 0.25
+  },
+  "lofo_public_feature_gb": 0.803,
+  "lofo_public_metadata_gb": 0.225,
+  "lofo_public_timing_gb": 0.282,
+  "lofo_public_length_gb": 0.225,
+  "trap_rows": 53,
+  "trap_rows_rule_correct": 26,
+  "trap_rows_causes": {
+   "effort_limit_ignored": 14,
+   "integrator_drift": 8,
+   "contact_tuning_residual": 12,
+   "passive_dissipation_ignored": 8,
+   "grasp_contact_model": 6,
+   "contact_stiffness_mismatch": 5
+  },
+  "newton_family_only_rule": 0.538,
+  "emulated_private_only_rule": 0.556
+ },
+ "abstain_hidden_cause_lofo": {
+  "acc": 0.296,
+  "chance": 0.5,
+  "n": 27
+ }
+}
